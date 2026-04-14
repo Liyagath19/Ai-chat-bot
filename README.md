@@ -1,11 +1,14 @@
 🤖 Simple AI Search Chatbot (Python)
+
 📌 Project Overview
+
 This project is a simple AI chatbot built using Python that searches through a local text file (data.txt) and returns relevant answers.
 
 It uses a basic keyword matching technique to simulate how AI search systems work.
 Endee is included in the environment but not used in this simplified version.
 
 🚀 Features
+
 🔍 Keyword-based search
 📂 Reads data from a local file
 💬 Interactive command-line chatbot
@@ -15,7 +18,9 @@ Endee is included in the environment but not used in this simplified version.
 Python 🐍
 File Handling
 String Matching
+
 📁 Project Structure
+
 chatbot-project/ │ ├── app.py # Main chatbot program ├── data.txt # Knowledge base (your data) └── README.md # Project documentation
 
 ⚙️ How It Works
@@ -24,6 +29,7 @@ Takes user input as a query
 Searches matching lines using keyword comparison
 Returns top results
 Displays output in chat format
+
 ⚙️ How It Works
 Loads data from data.txt
 Takes user input as a query
