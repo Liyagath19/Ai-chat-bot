@@ -1,4 +1,4 @@
-🤖 Simple AI Search Chatbot (Python)
+🤖 Simple AI Search Chatbot (using Python)
 
 📌 Project Overview
 
